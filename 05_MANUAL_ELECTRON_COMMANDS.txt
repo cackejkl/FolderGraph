@@ -1,0 +1,17 @@
+Manual Electron POC commands for FolderGraph v0.0.1
+
+This hotfix fixes black Electron windows caused by the backend not starting.
+
+Run:
+cd /d <你的 FolderGraph 解压目录>
+03_RUN_ELECTRON_DESKTOP_POC.cmd
+
+What changed:
+1. 03_RUN_ELECTRON_DESKTOP_POC.cmd now creates/uses .venv.
+2. It installs Python requirements before starting Electron.
+3. Electron main process prefers .venv\Scripts\python.exe.
+4. If backend still fails, Electron shows a diagnostic page instead of a black window.
+
+If it still fails:
+- Send desktop_poc_debug.log.
+- Also try opening http://127.0.0.1:7012/api/health while the CMD is still open.

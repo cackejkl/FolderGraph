@@ -1,0 +1,14 @@
+{
+  "name": "foldergraph-desktop-poc",
+  "version": "0.0.1",
+  "private": true,
+  "description": "FolderGraph v0.0.1 local visual asset management canvas",
+  "main": "desktop/electron/main.cjs",
+  "scripts": {
+    "electron": "electron desktop/electron/main.cjs",
+    "start": "electron desktop/electron/main.cjs"
+  },
+  "devDependencies": {
+    "electron": "31.7.7"
+  }
+}

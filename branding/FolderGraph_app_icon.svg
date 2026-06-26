@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+
+<defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0B707C"/>
+    <stop offset="100%" stop-color="#10C1B8"/>
+  </linearGradient>
+  <linearGradient id="folderGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#18D2C6"/>
+    <stop offset="100%" stop-color="#0FB3AD"/>
+  </linearGradient>
+  <linearGradient id="rear1Grad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#91E1D7"/>
+    <stop offset="100%" stop-color="#B7EBE4"/>
+  </linearGradient>
+  <linearGradient id="rear2Grad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#BEE9E4"/>
+    <stop offset="100%" stop-color="#D8F2EF"/>
+  </linearGradient>
+  <linearGradient id="mapFace1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#F8FBFB"/>
+    <stop offset="100%" stop-color="#EDEFF1"/>
+  </linearGradient>
+  <linearGradient id="mapFace2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ECEFF1"/>
+    <stop offset="100%" stop-color="#F8FAFB"/>
+  </linearGradient>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0b707c" flood-opacity="0.12"/>
+  </filter>
+</defs>
+
+
+    <rect x="24" y="24" width="464" height="464" rx="74" fill="url(#bgGrad)"/>
+    <g filter="url(#softShadow)">
+      <polygon points="244,198 302,170 302,401 244,431" fill="#FDFEFE"/>
+      <polygon points="302,170 361,198 361,431 302,401" fill="url(#mapFace1)"/>
+      <polygon points="361,198 422,169 422,400 361,431" fill="url(#mapFace2)"/>
+
+      <path d="M145 181
+               C148 164, 163 151, 181 151
+               L274 151
+               C289 151, 302 163, 302 178
+               L302 192
+               L244 219
+               L145 181 Z" fill="url(#rear2Grad)"/>
+
+      <path d="M116 204
+               C119 188, 132 175, 149 175
+               L244 175
+               C258 175, 270 187, 270 201
+               L270 215
+               L212 242
+               L116 204 Z" fill="url(#rear1Grad)"/>
+
+      <path d="M75 236
+               C79 216, 96 202, 117 202
+               L210 202
+               C225 202, 238 213, 241 228
+               L244 431
+               L90 369
+               C78 364, 70 352, 70 339
+               L70 251
+               C70 245, 72 240, 75 236 Z" fill="#FFFFFF"/>
+
+      <path d="M60 236
+               C64 214, 83 198, 106 198
+               L193 198
+               C212 198, 228 211, 232 229
+               L244 431
+               L88 370
+               C74 364, 64 351, 64 336
+               L64 251
+               C64 244, 62 239, 60 236 Z" fill="url(#folderGrad)"/>
+
+      <path d="M60 236
+               C64 214, 83 198, 106 198
+               L128 198
+               C134 198, 139 194, 141 188
+               C145 175, 156 165, 170 165
+               L249 165
+               C271 165, 289 181, 292 203
+               L302 170
+               C298 159, 288 151, 276 151
+               L178 151
+               C161 151, 147 160, 140 175
+               C137 181, 132 184, 125 184
+               L102 184
+               C80 184, 61 200, 58 222
+               Z" fill="#FFFFFF" opacity="0.98"/>
+    </g>
+    
+</svg>
